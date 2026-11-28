@@ -12,11 +12,11 @@ Start with the free edition. **Aura Script Pro** is priced at **US$15 per year a
 |---|---|
 | **Windows** (x64 and ARM) | [Microsoft Store](https://apps.microsoft.com/detail/9nsqkw8c6xp8) — automatic updates |
 | **Linux** (x86_64) | [AppImage and .deb — check available release assets](https://github.com/cheicksylla2006-creator/aurascript/releases) |
-| **Web** | Free browser edition — in development; public access not yet open |
+| **Web** | [Open AuraScript Web](https://app.aura-script.com/) — free, no account required |
 
 On Linux, make the AppImage executable and run it: `chmod +x Aura-Script-x86_64.AppImage && ./Aura-Script-x86_64.AppImage`. This repository contains the Claude plugin and the Linux releases; the application's source code is not published.
 
-**Quick links:** [Official website](https://www.aura-script.com/) · [Windows download](https://apps.microsoft.com/detail/9nsqkw8c6xp8) · [Linux releases](https://github.com/cheicksylla2006-creator/aurascript/releases) · [Report feedback](https://github.com/cheicksylla2006-creator/aurascript/issues) · [Support development](https://www.buymeacoffee.com/cheick).
+**Quick links:** [Open AuraScript Web](https://app.aura-script.com/) · [Official website](https://www.aura-script.com/) · [Windows download](https://apps.microsoft.com/detail/9nsqkw8c6xp8) · [Linux releases](https://github.com/cheicksylla2006-creator/aurascript/releases) · [Report feedback](https://github.com/cheicksylla2006-creator/aurascript/issues) · [Support development](https://www.buymeacoffee.com/cheick).
 
 ## Development update — AuraScript 3.0 series
 
@@ -31,7 +31,7 @@ Planned free additions:
 - **Versioned encrypted backups:** a destination chosen by the user, retention and restoration previews.
 - **Aurora:** additional in-app tools for design and automation. The public MCP connector retains its existing 13 tools.
 
-The proposed Pro edition adds advanced document analysis and side-by-side document/version comparison. The four new automation and backup features remain free. The price is set at US$15 per year for an individual subscription covering up to four devices, renewing annually until canceled. AuraScript Web is now planned as a free browser workspace, including guest access without an account. The Web editor is still in development and is not publicly available. Optional AuraScript accounts will connect the desktop and Web editions; encrypted manual backup and restoration are planned for Free and Pro. Pro is planned to add optional encrypted document synchronization through the user's own Google Drive or OneDrive, subject to implementation and validation. Local document storage remains the default. Purchase availability will be announced after release validation.
+The proposed Pro edition adds advanced document analysis and side-by-side document/version comparison. The four new automation and backup features remain free. The price is set at US$15 per year for an individual subscription covering up to four devices, renewing annually until canceled. AuraScript Web is now available as a free browser workspace, including guest access without an account. Documents remain in your browser by default; export regular backups. Optional AuraScript accounts will connect the desktop and Web editions; encrypted manual backup and restoration are planned for Free and Pro. Pro is planned to add optional encrypted document synchronization through the user's own Google Drive or OneDrive, subject to implementation and validation. Local document storage remains the default. Purchase availability will be announced after release validation.
 
 Windows certification is pending; check published release assets for Linux availability. Follow [release notes](https://www.aura-script.com/versions) or [CHANGELOG.md](CHANGELOG.md) for updates.
 
