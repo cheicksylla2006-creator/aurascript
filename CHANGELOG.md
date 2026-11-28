@@ -1,5 +1,11 @@
 # Aura Script — Release notes
 
+## Web 3.2 — Public free edition (November 28, 2026)
+
+- Open the free editor at https://app.aura-script.com/ — guest access without an account.
+- Documents remain in the browser by default; export backups regularly.
+- Pro sales, cloud synchronization, and desktop account continuity remain subject to validation. This Web launch does not announce a new desktop binary.
+
 ## 3.1 — Development roadmap (not released)
 
 - Free Web editor, including guest access without an account; local browser storage by default.
