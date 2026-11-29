@@ -4,7 +4,7 @@
 
 **Aura Script** is an independent writing workspace for Windows and Linux: real A4 documents, presentations, spreadsheets, canvas boards, code and PDF, with a local AI. This plugin lets Claude use Aura Script as its **working environment**: Claude can read what you are working on, search your library, and write documents, slides and spreadsheets straight into the app — while Aura Script keeps its document library on your computer by default. Content shared with an external assistant is processed according to that provider's terms.
 
-Start with the free edition. **Aura Script Pro** is priced at **US$15 per year as an individual subscription for up to four devices (automatic annual renewal until canceled)** (applicable taxes may vary by location). Sales are not yet open. See the [official Pro offer and launch status](https://www.aura-script.com/#offres). When sales open, sign in to your AuraScript account before subscribing through Polar so that the subscription is linked to your account. The four-device limit applies to Pro activations across compatible Desktop and Web editions, not to basic free access. GitHub releases remain free to download; no GitHub repository access is sold.
+Start with the free edition. **Aura Script Pro** is priced at **US$15 per year as an individual subscription for up to four devices (automatic annual renewal until canceled)** (applicable taxes may vary by location). Sales are not yet open. See the [official Pro offer and launch status](https://www.aura-script.com/#offres). When sales open, sign in to your AuraScript account before subscribing through Polar so that the subscription is linked to your account. The four-device limit applies to native Pro installations only; browser and PWA access do not consume an installation slot. Basic editing remains free. GitHub releases remain free to download; no GitHub repository access is sold.
 
 ## Download Aura Script
 
@@ -18,7 +18,7 @@ On Linux, make the AppImage executable and run it: `chmod +x Aura-Script-x86_64.
 
 **Quick links:** [Open AuraScript Web](https://app.aura-script.com/) · [Official website](https://www.aura-script.com/) · [Windows download](https://apps.microsoft.com/detail/9nsqkw8c6xp8) · [Linux releases](https://github.com/cheicksylla2006-creator/aurascript/releases) · [Report feedback](https://github.com/cheicksylla2006-creator/aurascript/issues) · [Support development](https://www.buymeacoffee.com/cheick).
 
-## Development update — AuraScript 3.0 series
+## Development update — AuraScript Web 3.2 and desktop 3.2.1 candidates
 
 The latest Windows candidate has been submitted to the Microsoft Store for certification. Availability is not yet confirmed. Use the Microsoft Store or published GitHub releases for the currently available version.
 
@@ -31,9 +31,13 @@ Planned free additions:
 - **Versioned encrypted backups:** a destination chosen by the user, retention and restoration previews.
 - **Aurora:** additional in-app tools for design and automation. The public MCP connector retains its existing 13 tools.
 
-The proposed Pro edition adds advanced document analysis and side-by-side document/version comparison. The four new automation and backup features remain free. The price is set at US$15 per year for an individual subscription covering up to four devices, renewing annually until canceled. AuraScript Web is now available as a free browser workspace, including guest access without an account. Documents remain in your browser by default; export regular backups. Optional AuraScript accounts will connect the desktop and Web editions; encrypted manual backup and restoration are planned for Free and Pro. Pro is planned to add optional encrypted document synchronization through the user's own Google Drive or OneDrive, subject to implementation and validation. Local document storage remains the default. Purchase availability will be announced after release validation.
+The proposed Pro edition adds advanced document analysis and side-by-side document/version comparison. The four new automation and backup features remain free. The price is set at US$15 per year for an individual subscription covering up to four devices, renewing annually until canceled. AuraScript Web is now available as a free browser workspace, including guest access without an account. Documents remain in your browser by default; export regular backups. The Web account supports Google, Microsoft and email-code sign-in, and account deletion from Settings (subject to recent authentication, subscription and device checks). Google Drive and OneDrive integration is enabled for Web Pro, with real-account end-to-end synchronization still to be validated. Desktop account continuity and encrypted backup/restore are subject to validation. Local document storage remains the default. Purchase availability will be announced after release validation.
 
-Windows certification is pending; check published release assets for Linux availability. Follow [release notes](https://www.aura-script.com/versions) or [CHANGELOG.md](CHANGELOG.md) for updates.
+The new 3.2.1 Windows sources and Linux DEB/AppImage candidates have been prepared. Native launch testing and Store certification/publication remain pending; the existing Linux GitHub release assets are not the new candidates. Check published release assets for current availability. Follow [release notes](https://www.aura-script.com/versions) or [CHANGELOG.md](CHANGELOG.md) for updates.
+
+### Web 3.2 — November 29, 2026
+
+The Web update is deployed: light sign-in screen with Google and Microsoft branding, account deletion, and Pro-only personal remote AI providers. The production release passed 143 automated tests (including simulated provider and account operations). Live OAuth, cloud document synchronization, and a paid checkout still require end-to-end validation. Pro sales remain closed. Native releases are not announced as published until the actual binaries are available.
 
 ## What Aura Script can do
 
@@ -41,10 +45,10 @@ Windows certification is pending; check published release assets for Linux avail
 - **Aurora, a local AI** — summaries, rewrites, outlines and translations that run entirely on your computer, offline.
 - **A brain, even without AI** — summary, keywords, outline, readability, proofreading and natural-language commands (“insert a 3x4 table”, “analyse the sheet”) work instantly with no model and no connection; AI comes as reinforcement and its suggestions are checked.
 - **Health** — templates for consultation reports, medication schedules, health diaries and care handovers; extraction of medications and vital signs, medical abbreviations, de-identification. Health text is never sent to an online AI without your consent.
-- **Or your own AI** — connect ChatGPT, Claude, Gemini, Mistral or OpenRouter with your own key; it becomes the main assistant. Text changes can be reviewed and accepted or rejected; connector edits follow your chosen permissions.
+- **Or your own AI** — the new desktop 3.2.1 candidates reserve remote personal API keys for Pro, preserving the existing provider branding and assistant behavior. Local models remain free. Web Pro supports personal OpenAI, Claude and Gemini keys. Compatible desktop providers include ChatGPT, Claude, Gemini, Mistral and OpenRouter. Text changes can be reviewed and accepted or rejected; connector edits follow your chosen permissions.
 - **It adapts on its own** — Aura Script recognises what you are writing (music, maths, physics, chemistry, biology, computing, languages, economics, law, screenplay, poetry) and shows the right tools: guitar and piano chord diagrams, chemical equation balancing, toned pinyin, screenplay layout…
 - **Group mode** — work together on the same canvas over your local network, end-to-end encrypted, with no server.
-- **Private by design** — no account, no ads, no analytics; local data protection varies by platform; see the privacy policy. Available in 6 languages, in violet or Sakura pink, light, dark or paper mode.
+- **Private by design** — no account required for basic editing, no ads; local data protection varies by platform; see the privacy policy. Available in 6 languages, in violet or Sakura pink, light, dark or paper mode.
 - **Works with AI assistants** — a local MCP connector lets Claude, Gemini CLI, Codex, Copilot, Cursor, Windsurf or LM Studio work inside Aura Script (this plugin).
 
 ## Install the Claude plugin
