@@ -7,7 +7,7 @@
 - Personal OpenAI, Claude and Gemini API use restricted to verified Pro; active provider name and colors adapt in the Web assistant.
 - Google Drive and OneDrive Pro integration enabled; live synchronization and OAuth tests remain pending.
 - Private GitHub source and independent staging/production deployment branches; 143 automated production-build tests passed. Real external API responses and paid checkout are not covered by these results.
-- Pro sales remain closed.
+- Pro sales opened on November 29, 2026 through the authenticated Web checkout.
 
 ## Desktop 3.2.1 — Release candidates (not published)
 
@@ -20,7 +20,7 @@
 
 - Open the free editor at https://app.aura-script.com/ — guest access without an account.
 - Documents remain in the browser by default; export backups regularly.
-- Pro sales, cloud synchronization, and desktop account continuity remain subject to validation. This Web launch does not announce a new desktop binary.
+- At this earlier release, Pro sales, cloud synchronization, and desktop account continuity remained subject to validation. This Web launch does not announce a new desktop binary.
 
 ## 3.1 — Development roadmap (not released)
 
@@ -28,7 +28,7 @@
 - Optional shared AuraScript account for Web and desktop. Guest documents should remain recoverable when signing in.
 - Planned portable encrypted backup and restoration for Free and Pro.
 - Planned Pro synchronization through personal Google Drive or OneDrive; cross-device encryption, conflict handling and recovery remain under development.
-- Pro: US$15/year, individual subscription, automatic annual renewal until canceled, up to four Pro device activations across supported platforms. Sales remain closed.
+- Pro: US$15/year, individual subscription, automatic annual renewal until canceled, up to four Pro device activations across supported platforms. Sales were closed at this stage.
 - At the time of this roadmap, the Web editor, account linking and document synchronization were not publicly available yet. This roadmap is not a release or a guarantee of availability.
 
 ## 3.0.0 — In validation (not released)
@@ -43,7 +43,7 @@ Development preview based on the November 27, 2026 source version. A newer Windo
 - Encrypted versioned backup: user-selected folder, retention and restore preview with duplicate choices.
 - Aurora: new internal Canvas and automation tools.
 
-### Pro — not on sale
+### Pro — historical roadmap before sales opened
 - Advanced document analysis and side-by-side document/version comparison with HTML export.
 - Limited previews without a license.
 - Commercial terms superseded by the 3.1 roadmap above. Sales remain closed.
@@ -51,7 +51,7 @@ Development preview based on the November 27, 2026 source version. A newer Windo
 ### Release gates
 - The external MCP tool set remains unchanged (13 tools); internal Aurora tools are not exposed.
 - Validate Windows MSIX, multi-PDF export, external-disk backup/restore and Linux packaging before release.
-- This documentation does not publish binaries or enable paid checkout.
+- These historical notes do not publish binaries.
 
 ## 2.8 — Public release series
 
