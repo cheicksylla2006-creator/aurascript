@@ -1,4 +1,8 @@
-# Aura Script
+# AuraScript (Aura Script) — Official project by SyllaBora
+
+**[AuraScript – official website / Site officiel](https://www.aura-script.com/)** · [Open AuraScript Web](https://app.aura-script.com/)
+
+AuraScript (also known as Aura Script) is the independent writing and creation software by SyllaBora. Its official website is **[www.aura-script.com](https://www.aura-script.com/)**.
 
 <img src=".claude-plugin/icon.png" width="96" alt="Aura Script">
 
