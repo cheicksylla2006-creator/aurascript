@@ -1,5 +1,21 @@
 # Aura Script — Release notes
 
+## Web 3.2 — November 29, 2026 (deployed)
+
+- Light sign-in screen with Google and Microsoft branding; optional account, guest editor retained.
+- Account deletion from settings, with explicit confirmation, recent authentication, subscription and device checks. Local and cloud document copies are not automatically erased.
+- Personal OpenAI, Claude and Gemini API use restricted to verified Pro; active provider name and colors adapt in the Web assistant.
+- Google Drive and OneDrive Pro integration enabled; live synchronization and OAuth tests remain pending.
+- Private GitHub source and independent staging/production deployment branches; 143 automated production-build tests passed. Real external API responses and paid checkout are not covered by these results.
+- Pro sales remain closed.
+
+## Desktop 3.2.1 — Release candidates (not published)
+
+- Windows source candidate, Linux AMD64 DEB and x86_64 AppImage prepared.
+- Existing local Aurora engines and provider integrations retained; local AI remains free, remote personal API calls require Pro in the new candidates.
+- Account and storage-link fixes; native graphical launch and actual entitlement checks remain to validate.
+- These notes do not replace the existing public release assets or announce Store certification.
+
 ## Web 3.2 — Public free edition (November 28, 2026)
 
 - Open the free editor at https://app.aura-script.com/ — guest access without an account.
@@ -13,7 +29,7 @@
 - Planned portable encrypted backup and restoration for Free and Pro.
 - Planned Pro synchronization through personal Google Drive or OneDrive; cross-device encryption, conflict handling and recovery remain under development.
 - Pro: US$15/year, individual subscription, automatic annual renewal until canceled, up to four Pro device activations across supported platforms. Sales remain closed.
-- The Web editor, account linking and document synchronization are not publicly available yet. This roadmap is not a release or a guarantee of availability.
+- At the time of this roadmap, the Web editor, account linking and document synchronization were not publicly available yet. This roadmap is not a release or a guarantee of availability.
 
 ## 3.0.0 — In validation (not released)
 
