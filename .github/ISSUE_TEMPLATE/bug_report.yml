@@ -1,0 +1,52 @@
+name: Bug report / Signaler un bug
+description: Help us reproduce a problem in AuraScript.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve AuraScript! English and French are welcome.
+        **Do not share documents, passwords, API keys or personal data.** For vulnerabilities, follow [SECURITY.md](https://github.com/cheicksylla2006-creator/aurascript/blob/main/SECURITY.md) instead of posting publicly.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / Plateforme
+      options:
+        - Web
+        - Windows
+        - Linux
+        - Claude / MCP connector
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AuraScript version and OS/browser
+      placeholder: "Web, Firefox on Linux; or desktop version from Help > About"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / Étapes
+      placeholder: "1. Open ...\n2. Click ...\n3. Observe ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / Résultat attendu
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / Résultat obtenu
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Optional screenshots or sanitized error messages
+      description: Remove any personal or confidential information.
