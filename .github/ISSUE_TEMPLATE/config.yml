@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try AuraScript Web
+    url: https://app.aura-script.com/
+    about: Open the free browser editor.
+  - name: Report a security vulnerability privately
+    url: https://github.com/cheicksylla2006-creator/aurascript/blob/main/SECURITY.md
+    about: Follow the security disclosure instructions rather than opening a public issue.
