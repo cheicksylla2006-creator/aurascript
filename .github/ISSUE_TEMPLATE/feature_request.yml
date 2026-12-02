@@ -1,0 +1,35 @@
+name: Feature or feedback / Suggestion
+description: Tell us what would make AuraScript more useful for you.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and French are welcome. Please do not include confidential documents or personal information.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Your workflow / Votre usage
+      description: What are you trying to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: What is difficult or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested improvement (optional)
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / Plateforme
+      options:
+        - Web
+        - Windows
+        - Linux
+        - Claude / MCP connector
+        - Multiple or not sure
