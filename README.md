@@ -14,6 +14,10 @@ Start with the free edition. **Aura Script Pro** is priced at **US$4/month, US$1
 
 Open the [free Web editor](https://app.aura-script.com/) without creating an account, or use the platform links below. AuraScript combines document editing and flexible AI in a local-first workspace; compatible local AI remains free on desktop. If you try it, share your experience on [Product Hunt](https://www.producthunt.com/posts/aurascript) or report a reproducible issue on [GitHub](https://github.com/cheicksylla2006-creator/aurascript/issues).
 
+## Documentation
+
+[Read the Aura Script guides](https://www.aura-script.com/en/docs) · [Lire la documentation en français](https://www.aura-script.com/documentation)
+
 ## Watch Aura Script in action
 
 [Watch the three demos in English](https://www.aura-script.com/en/#demonstrations) · [Voir les démonstrations en français](https://www.aura-script.com/#demonstrations)

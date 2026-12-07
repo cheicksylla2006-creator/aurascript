@@ -4,7 +4,8 @@
 
 - The French and English homepages show three recorded Aura Script V4 desktop workflows in a horizontal carousel. The selected video starts muted when it enters view and pauses when it leaves.
 - The videos offer French and English captions. The Excel workbook and PowerPoint presentation are available to download. The shorter Web demo shows a Word export.
-- The updated sitemap lists the 19 canonical pages. The Cloudflare vitrine source in this repository reflects the deployed website.
+- The homepages now link to bilingual documentation with animated guide cards and a compact pricing summary. The three desktop demos use inline playback with a site-provided fallback instead of browser media overlays.
+- The sitemap includes the French and English documentation pages.
 
 ## Web 3.2 — November 29, 2026 (deployed)
 
