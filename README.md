@@ -18,7 +18,7 @@ Open the [free Web editor](https://app.aura-script.com/) without creating an acc
 
 [Watch the three demos in English](https://www.aura-script.com/en/#demonstrations) · [Voir les démonstrations en français](https://www.aura-script.com/#demonstrations)
 
-The site shows real recordings from the desktop V4 preview. Explore a sales dashboard in Code, analyse sales and download the exported Excel workbook, or build a launch plan and download the PowerPoint presentation. The short Word export demo uses the Web edition.
+The site shows real recordings from the desktop V4 preview. Watch a sales dashboard being coded and previewed, formulas being entered and recalculated in Excel, and a launch presentation being written and turned into a Gantt chart. The Excel and PowerPoint exports are available to download. The short Word export demo uses the Web edition.
 
 ## Download Aura Script
 

@@ -2,7 +2,7 @@
 
 ## Website — December 7, 2026
 
-- The French and English homepages show actual Aura Script V4 desktop captures and three roughly 30-second Code, Excel and PowerPoint demos in a horizontal carousel.
+- The French and English homepages show three recorded Aura Script V4 desktop workflows in a horizontal carousel. The selected video starts muted when it enters view and pauses when it leaves.
 - The videos offer French and English captions. The Excel workbook and PowerPoint presentation are available to download. The shorter Web demo shows a Word export.
 - The updated sitemap lists the 19 canonical pages. The Cloudflare vitrine source in this repository reflects the deployed website.
 

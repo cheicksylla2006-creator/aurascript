@@ -20,4 +20,4 @@ The [sitemap](https://www.aura-script.com/sitemap.xml) lists all canonical pages
 
 Watch the [French carousel](https://www.aura-script.com/#demonstrations) or the [English carousel](https://www.aura-script.com/en/#demonstrations). The recordings show Code, Excel and PowerPoint workflows in the V4 desktop preview. The Word export demonstration uses the Web editor.
 
-The video carousel supports touch scrolling, buttons, keyboard navigation and reduced motion. Videos load on demand, and switching cards pauses the previous video. Word, Excel and PowerPoint sample exports are available on the same page.
+The video carousel supports touch scrolling, buttons, keyboard navigation and reduced motion. The selected video starts muted when visible and pauses when it leaves view. Videos load on demand and respect the reduced-motion setting. Word, Excel and PowerPoint sample exports are available on the same page.
