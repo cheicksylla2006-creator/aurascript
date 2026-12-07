@@ -14,6 +14,12 @@ Start with the free edition. **Aura Script Pro** is priced at **US$4/month, US$1
 
 Open the [free Web editor](https://app.aura-script.com/) without creating an account, or use the platform links below. AuraScript combines document editing and flexible AI in a local-first workspace; compatible local AI remains free on desktop. If you try it, share your experience on [Product Hunt](https://www.producthunt.com/posts/aurascript) or report a reproducible issue on [GitHub](https://github.com/cheicksylla2006-creator/aurascript/issues).
 
+## Watch Aura Script in action
+
+[Watch the three demos in English](https://www.aura-script.com/en/#demonstrations) · [Voir les démonstrations en français](https://www.aura-script.com/#demonstrations)
+
+The site shows real recordings from the desktop V4 preview. Explore a sales dashboard in Code, analyse sales and download the exported Excel workbook, or build a launch plan and download the PowerPoint presentation. The short Word export demo uses the Web edition.
+
 ## Download Aura Script
 
 | Platform | Get it |
@@ -125,7 +131,7 @@ Claude reads the document, then calls `edit_text`; Aura Script shows a word-by-w
 
 ## Privacy Policy
 
-Aura Script is designed for local-first document storage, without an obligatory account. Its Windows edition uses operating-system protection for locally stored data; see the current privacy policy for platform-specific details. The connector communicates with Aura Script on the same computer via a local channel (named pipe on Windows or socket on Linux); it sends nothing to the plugin's author or to any third party. When you use the tools, the content that Claude reads or writes is exchanged between Aura Script and your Claude app, and is then handled under Anthropic's own privacy policy. A short activity log of tool calls (time, assistant, tool name, result) is kept locally in Aura Script and can be cleared at any time. Full policy: https://www.aura-script.com/confidentialite/
+Aura Script is designed for local-first document storage, without an obligatory account. Its Windows edition uses operating-system protection for locally stored data; see the current privacy policy for platform-specific details. The connector communicates with Aura Script on the same computer via a local channel (named pipe on Windows or socket on Linux); it sends nothing to the plugin's author or to any third party. When you use the tools, the content that Claude reads or writes is exchanged between Aura Script and your Claude app, and is then handled under Anthropic's own privacy policy. A short activity log of tool calls (time, assistant, tool name, result) is kept locally in Aura Script and can be cleared at any time. Full policy: https://www.aura-script.com/confidentialite
 
 ## Support independent development
 

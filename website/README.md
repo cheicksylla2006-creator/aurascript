@@ -1,23 +1,23 @@
-# AuraScript website
+# Aura Script website
 
-Source of the official website at https://www.aura-script.com.
+The [official website](https://www.aura-script.com/) is served by the Cloudflare Worker named `aura-script`. [`worker.js`](worker.js) is the self-contained source of the public vitrine. It includes the rendered pages, local styles and scripts, and the demo media. The Web editor is hosted separately at [app.aura-script.com](https://app.aura-script.com/).
 
-## Hosting
+## Public pages
 
-The site is served by the Cloudflare Worker named `aura-script`. It is a self-contained ES module with no third-party runtime dependencies, fonts, trackers, or analytics.
+| French | English |
+| --- | --- |
+| [Accueil](https://www.aura-script.com/) | [Home](https://www.aura-script.com/en/) |
+| [Fonctionnalités](https://www.aura-script.com/produit) | [Features](https://www.aura-script.com/en/features) |
+| [Aurora](https://www.aura-script.com/aurora) | [Aurora](https://www.aura-script.com/en/aurora) |
+| [Tarifs](https://www.aura-script.com/tarifs) | [Pricing](https://www.aura-script.com/en/pricing) |
+| [Téléchargements](https://www.aura-script.com/telechargements) | [Downloads](https://www.aura-script.com/en/downloads) |
+| [À propos](https://www.aura-script.com/a-propos) | [About](https://www.aura-script.com/en/about) |
+| [Contact](https://www.aura-script.com/contact) | [Contact](https://www.aura-script.com/en/contact) |
 
-## Routes
+The [sitemap](https://www.aura-script.com/sitemap.xml) lists all canonical pages, including the French privacy policy, terms, security page, release notes and Claude connector guide. The apex domain redirects permanently to `www.aura-script.com`.
 
-- `/` — product presentation, Free/Pro positioning and downloads
-- `/confidentialite` — privacy policy
-- `/securite` — security overview and vulnerability contact
-- `/conditions` — terms of use
-- `/versions` — public versions and roadmap status
-- `/robots.txt`, `/sitemap.xml`, `/.well-known/security.txt`
-- `/favicon.svg`, `/og.svg`, `/manifest.webmanifest`
+## Demonstrations
 
-## Design and performance
+Watch the [French carousel](https://www.aura-script.com/#demonstrations) or the [English carousel](https://www.aura-script.com/en/#demonstrations). The recordings show Code, Excel and PowerPoint workflows in the V4 desktop preview. The Word export demonstration uses the Web editor.
 
-The interface is responsive, honors `prefers-reduced-motion`, and uses only local CSS, JavaScript, and SVG. The page is intentionally buildless so that the deployed source remains easy to audit and roll back.
-
-The public site must describe AuraScript Pro as **in development** until the functions and commercial flow are ready.
+The video carousel supports touch scrolling, buttons, keyboard navigation and reduced motion. Videos load on demand, and switching cards pauses the previous video. Word, Excel and PowerPoint sample exports are available on the same page.
