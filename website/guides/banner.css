@@ -1,0 +1,38 @@
+.aura-banner {
+  position: relative;
+  aspect-ratio: 12 / 5;
+  max-height: 520px;
+  margin: clamp(1.65rem, 4.4vw, 3.6rem) auto 0;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: clamp(1.1rem, 3vw, 2.25rem);
+  border: 1px solid #553b711c;
+  background: linear-gradient(90deg, #eadfcf 0%, #f4e9d7 70%, #382547 70%, #21182b 100%);
+}
+.aura-banner-art { display: block; width: 100%; height: 100%; }
+.aura-banner-toggle {
+  position: absolute;
+  right: clamp(.5rem, 1.5vw, 1rem);
+  bottom: clamp(.5rem, 1.5vw, 1rem);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #fff5;
+  border-radius: 50%;
+  color: #fff;
+  background: #241934cf;
+}
+.aura-banner-toggle:hover { background: #241934; }
+.aura-banner-toggle span { width: 10px; height: 13px; border-inline: 2px solid currentColor; }
+.aura-banner-toggle[data-paused] span {
+  width: 0;
+  border: 0;
+  border-block: 7px solid transparent;
+  border-left: 10px solid currentColor;
+  transform: translateX(1px);
+}
+.aura-demo.wrap { margin-block: clamp(3rem, 7vw, 6rem); }
+@media (max-width: 620px) {
+  .aura-banner { aspect-ratio: 5 / 4; }
+}

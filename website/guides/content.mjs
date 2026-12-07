@@ -5,7 +5,6 @@ export const translations = {
     browse: 'Tous les guides', topics: 'Guides Aura Script', onPage: 'Dans ce guide',
     previous: 'Guide précédent', next: 'Guide suivant', example: 'Ventes Web · exemple',
     months: ['Jan.', 'Fév.', 'Mars'], open: 'Lire la démo', pause: 'Mettre la démo en pause', replay: 'Revoir la démo',
-    pricing: ['Gratuit pour commencer. Pro à 4 USD par mois.', 'L’édition Web de base est gratuite sans limite de durée. Importez vos fichiers compatibles sans quota lié à l’abonnement.', 'Voir les tarifs', '/tarifs'],
     articles: [
       {
         slug: 'demarrer', title: 'Premiers pas', description: 'Créez un document et gardez-en une copie.',
@@ -47,7 +46,6 @@ export const translations = {
     browse: 'All guides', topics: 'Aura Script guides', onPage: 'On this page',
     previous: 'Previous guide', next: 'Next guide', example: 'Web sales · sample data',
     months: ['Jan', 'Feb', 'Mar'], open: 'Play demo', pause: 'Pause demo', replay: 'Replay demo',
-    pricing: ['Start free. Pro is US$4 a month.', 'Basic web editing is free with no time limit. Import supported files without a subscription quota.', 'See pricing', '/en/pricing'],
     articles: [
       {
         slug: 'getting-started', title: 'Getting started', description: 'Create your first document and keep a copy.',

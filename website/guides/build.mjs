@@ -1,9 +1,12 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { translations } from './content.mjs';
+import { homeOffers, moveHomeDemos } from './home.mjs';
 
 const origin = 'https://www.aura-script.com';
 const stylesheet = '/assets/aura-guides-v1.css';
 const guidesScript = '/assets/aura-guides-v1.js';
+const bannerStyle = '/assets/aura-banner-v1.css';
+const bannerScript = '/assets/aura-banner-v1.js';
 const demoScript = '/media/demo-projects/demo-v3.js';
 const sourceDemoScript = '/media/demo-projects/demo-v2.js';
 const styleTag = '<link rel="stylesheet" href="' + stylesheet + '">';
@@ -40,12 +43,6 @@ function shelf(copy) {
     escape(copy.next) + '">›</button></div></section>';
 }
 
-function price(copy) {
-  const [title, desc, label, path] = copy.pricing;
-  return '<section id="offres" class="wrap guide-price" aria-labelledby="plans-title"><div><h2 id="plans-title">' +
-    escape(title) + '</h2><p>' + escape(desc) + '</p></div><a class="button secondary" href="' + path + '">' + escape(label) + '</a></section>';
-}
-
 function addDocumentation(page, copy) {
   const link = '<a href="' + copy.docs + '">' + copy.label + '</a>';
   return page.replace(/(<a href="(?:\/#faq|\/en\/#faq)">FAQ<\/a>)/g, (item, _anchor, offset) =>
@@ -54,14 +51,14 @@ function addDocumentation(page, copy) {
     .replace(/(<strong>(?:Produit|Product)<\/strong>)(?!<a href="(?:\/documentation|\/en\/docs)")/, '$1' + link);
 }
 
-function adaptHome(page, copy) {
+function adaptHome(page, copy, locale) {
   if (page.includes('guide-shelf-heading')) {
     page = page.replace(/<section class="wrap guide-shelf".*?<\/section>/s, shelf(copy))
-      .replace(/<section id="offres" class="wrap guide-price".*?<\/section>/s, price(copy));
+      .replace(/<section id="offres" class="wrap (?:guide-price|plans)".*?<\/section>/s, homeOffers(locale));
   } else {
     const section = /<section id="offres" class="wrap plans".*?<\/section>/s;
     if (!section.test(page)) throw new Error('Missing homepage offers');
-    page = page.replace(section, shelf(copy) + '\n' + price(copy));
+    page = page.replace(section, shelf(copy) + '\n' + homeOffers(locale));
   }
   if (page.includes(sourceDemoScript)) {
     const videoCard = /<video controls muted playsinline([^>]+)aria-labelledby="(demo-[a-z]+)">([\s\S]*?)<\/video>/g;
@@ -85,7 +82,10 @@ function adaptHome(page, copy) {
     page = page.replace('dans Aura Script V4 pour ordinateur.', 'dans l’aperçu d’Aura Script V4 pour ordinateur.');
   }
   if (!page.includes(styleTag)) page = page.replace('</head>', styleTag + scriptTag(guidesScript) + '</head>');
-  return page;
+  if (!page.includes(bannerScript)) {
+    page = page.replace('</head>', '<link rel="stylesheet" href="' + bannerStyle + '">' + scriptTag(bannerScript) + '</head>');
+  }
+  return moveHomeDemos(page, locale);
 }
 
 function links(items) {
@@ -150,9 +150,10 @@ const end = input.indexOf('\n', start);
 const site = JSON.parse(input.slice(start, end).trimEnd().replace(/;$/, ''));
 for (const [path, page] of Object.entries(site.pages)) {
   if (path.startsWith('/documentation') || path.startsWith('/en/docs')) continue;
-  const copy = path.startsWith('/en/') ? translations.en : translations.fr;
+  const locale = path.startsWith('/en/') ? 'en' : 'fr';
+  const copy = translations[locale];
   const updated = addDocumentation(page, copy);
-  site.pages[path] = path === copy.home ? adaptHome(updated, copy) : updated;
+  site.pages[path] = path === copy.home ? adaptHome(updated, copy, locale) : updated;
 }
 const pairs = [[translations.fr.docs, translations.en.docs], ...translations.fr.articles.map((guide, i) =>
   [translations.fr.docs + '/' + guide.slug, translations.en.docs + '/' + translations.en.articles[i].slug])];
@@ -171,4 +172,6 @@ const autoplay = previousDemo.replace('// The native controls allow playback whe
 site.assets[demoScript] = asset('application/javascript; charset=utf-8', autoplay + '\n' + read('./cinematic.js'));
 site.assets[stylesheet] = asset('text/css; charset=utf-8', read('./guides.css'));
 site.assets[guidesScript] = asset('application/javascript; charset=utf-8', read('./guides.js'));
+site.assets[bannerStyle] = asset('text/css; charset=utf-8', read('./banner.css'));
+site.assets[bannerScript] = asset('application/javascript; charset=utf-8', read('./banner.js'));
 writeFileSync(location, input.slice(0, start) + JSON.stringify(site) + ';' + input.slice(end));
