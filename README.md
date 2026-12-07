@@ -1,8 +1,8 @@
-# AuraScript (Aura Script) — Official project by SyllaBora
+# Aura Script — Documents, spreadsheets and presentations with Aurora
 
-**[AuraScript – official website / Site officiel](https://www.aura-script.com/)** · [Open AuraScript Web](https://app.aura-script.com/)
+[Aura Script](https://www.aura-script.com/en/) is SyllaBora’s writing and creation workspace for Web, Windows and Linux. Draft a document, build a spreadsheet or design a presentation with Aurora, the AI assistant.
 
-AuraScript (also known as Aura Script) is the independent writing and creation software by SyllaBora. Its official website is **[www.aura-script.com](https://www.aura-script.com/)**.
+**En français** — [Aura Script, l’éditeur de documents de SyllaBora](https://www.aura-script.com/), permet de rédiger un texte, de construire un tableur et de préparer une présentation avec Aurora. [Ouvrir la version Web gratuite](https://app.aura-script.com/).
 
 <img src=".claude-plugin/icon.png" width="96" alt="Aura Script">
 
