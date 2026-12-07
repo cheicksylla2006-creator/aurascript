@@ -1,0 +1,20 @@
+.aura-shots{margin:clamp(2rem,5vw,4rem) auto 0;max-width:67rem;scroll-margin-top:6rem;text-align:left}
+.shots-head{display:flex;align-items:end;justify-content:space-between;gap:.8rem 2rem;flex-wrap:wrap;margin-bottom:1rem}
+.shots-head h2,.studio-demos h2{margin:0;font-size:clamp(1.85rem,4vw,3.2rem)}
+.shots-head p,.studio-demos header p,.studio-copy p:last-child{margin:.45rem 0 0;color:var(--muted)}
+.aura-shots .shots-window{display:block;margin:0;border:1px solid var(--line,#dcdde6);border-radius:1.2rem;overflow:hidden;background:var(--paper,#fff)}
+.shots-titlebar{position:relative;padding:.7rem;text-align:center;font-size:.82rem;font-weight:650;border-bottom:1px solid var(--line,#ddd)}
+.shots-dots{display:flex;gap:.37rem;position:absolute;left:1rem;top:50%;transform:translateY(-50%)}
+.shots-dots i{height:.6rem;width:.6rem;border-radius:50%;background:#f27872}
+.shots-dots i:nth-child(2){background:#e1b64d}.shots-dots i:nth-child(3){background:#65bd7a}
+.shots-images img{width:100%;height:auto;display:block}.shots-images img[hidden]{display:none}
+.shots-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem;padding:.65rem;border-top:1px solid var(--line,#ddd)}
+.shots-controls button{font:inherit;font-size:.84rem;cursor:pointer;min-height:40px;min-width:40px;border:1px solid transparent;border-radius:.65rem;background:none;color:inherit;padding:.3rem .66rem}
+.shots-controls button[aria-pressed=true]{border-color:currentColor;font-weight:700}.shots-controls button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.studio-demos{padding-block:clamp(2.5rem,6vw,5rem);scroll-margin-top:5rem}
+.studio-demos header p{max-width:63ch}.studio-cards{display:grid;gap:1.5rem;margin-top:1.55rem}
+.studio-card{border:1px solid var(--line,#ddd);border-radius:1.25rem;overflow:hidden;align-self:start}
+.studio-copy{padding:1.1rem 1.15rem}.studio-copy h3{margin:.3rem 0 0;font-size:clamp(1.15rem,2.6vw,1.65rem)}
+.studio-card video{width:100%;height:auto;aspect-ratio:8/5;display:block;background:#171622}
+.studio-example,.studio-quick{display:inline-block;margin:1rem 1.15rem}.studio-quick{margin-left:0}
+@media(min-width:900px){.studio-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(13rem,.6fr) minmax(0,1.4fr);align-items:center}}

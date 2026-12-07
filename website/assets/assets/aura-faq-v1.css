@@ -1,0 +1,56 @@
+.faq {
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3.5rem);
+}
+.faq > div { min-width: 0; }
+.faq details,
+.faq details:last-child {
+  margin-bottom: .65rem;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #d9ccdf;
+  border-radius: .85rem;
+  background: #faf7fc;
+  color: #241d2a;
+}
+.faq details[open] { border-color: #8b669f; background: #f3ecf7; }
+.faq details > summary {
+  grid-template-columns: minmax(0, 1fr) 1.75rem;
+  min-height: 3.45rem;
+  gap: .8rem;
+  padding: .75rem .9rem;
+  align-items: center;
+  line-height: 1.36;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.faq details > summary:hover { background: #eee4f2; }
+.faq details > summary:focus-visible { outline-offset: -3px; }
+.faq details > summary::after {
+  box-sizing: border-box;
+  width: .56rem;
+  height: .56rem;
+  margin-right: .5rem;
+  border-width: 2px;
+  color: #644075;
+}
+.faq details[open] > summary { border-bottom: 1px solid #d5badf; }
+.faq details > p { padding: .9rem; margin: 0; line-height: 1.6; color: #4a3753; }
+.faq details > p a { color: #633387; text-underline-offset: .19em; }
+:root[data-theme="dark"] .faq details {
+  border-color: #746181;
+  background: #28212e;
+  color: #f5edf8;
+}
+:root[data-theme="dark"] .faq details[open] { border-color: #b58bc8; background: #35283f; }
+:root[data-theme="dark"] .faq details > summary:hover { background: #402f4c; }
+:root[data-theme="dark"] .faq details[open] > summary { border-bottom-color: #80668c; }
+:root[data-theme="dark"] .faq details > summary::after { color: #dec1ed; }
+:root[data-theme="dark"] .faq details > p { color: #e6d7e9; }
+:root[data-theme="dark"] .faq details > p a { color: #e4bcf5; }
+@media (max-width: 850px) {
+  .faq { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq details > summary::after { transition: none; }
+}

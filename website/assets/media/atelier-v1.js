@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-film-time]').forEach(button=>button.addEventListener('click',()=>{const player=document.getElementById('aura-recording'),sec=Number(button.dataset.filmTime);if(player.readyState>=1)player.currentTime=sec;else player.addEventListener('loadedmetadata',()=>{player.currentTime=sec},{once:true});player.play().catch(()=>{});}));

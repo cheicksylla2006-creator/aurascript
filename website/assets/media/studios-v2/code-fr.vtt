@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Le document HTML structure le tableau de bord.
+
+00:00:06.000 --> 00:00:11.000
+Le fichier CSS règle la mise en page et les couleurs.
+
+00:00:11.000 --> 00:00:17.000
+Le fichier JSON contient les ventes des deux canaux.
+
+00:00:17.000 --> 00:00:26.000
+L’aperçu HTML affiche le tableau de bord et ses détails par canal.
+
+00:00:26.000 --> 00:00:30.000
+Le fichier JSON s’affiche aussi sous forme de tableau.

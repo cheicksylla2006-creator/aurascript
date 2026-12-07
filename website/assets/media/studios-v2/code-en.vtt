@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+HTML defines the dashboard structure.
+
+00:00:06.000 --> 00:00:11.000
+The CSS file controls layout and colours.
+
+00:00:11.000 --> 00:00:17.000
+The JSON file contains sales for both channels.
+
+00:00:17.000 --> 00:00:26.000
+The HTML preview shows the dashboard and each channel’s details.
+
+00:00:26.000 --> 00:00:30.000
+The JSON file can also be viewed as a table.

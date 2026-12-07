@@ -1,5 +1,11 @@
 # Aura Script — Release notes
 
+## 2026-12-07 | Website UHD videos
+
+- Four English project films in desktop UHD, with HD for mobile and restricted connections.
+- No eager media downloads. Word playback stays inline and keeps its chapter shortcuts.
+- The desktop videos show Aura Script V4 in testing. No app distribution changed.
+
 ## Website — December 7, 2026
 
 - The French and English homepages show three recorded Aura Script V4 desktop workflows in a horizontal carousel. The selected video starts muted when it enters view and pauses when it leaves.
