@@ -10,19 +10,19 @@
 
 Start with the free edition. **Aura Script Pro** is priced at **US$4/month, US$10/3 months or US$30/year** (individual subscription; same Pro features across all billing periods, up to four compatible native installations, automatic renewal until canceled) (applicable taxes may vary by location). Subscriptions opened on November 29, 2026 through AuraScript Web. See the [official Pro offer and launch status](https://www.aura-script.com/#offres). To subscribe, sign in to your AuraScript account before subscribing through Polar so that the subscription is linked to your account. The four-device limit applies to native Pro installations only; browser and PWA access do not consume an installation slot. Basic editing and document imports remain free, with no plan-based import quota. Personal AI-provider charges are separate. GitHub releases remain free to download; no GitHub repository access is sold.
 
+## Try the sales margin example
+
+[Watch the desktop preview](https://www.aura-script.com/en/?utm_source=github&utm_medium=referral&utm_campaign=sales_margin_demo#demonstrations), then [download the example workbook](https://www.aura-script.com/media/demo-projects/Suivi-commercial.xlsx). Change a cost and follow the effect on the margin. The same demo collection shows how to code a sales dashboard and turn launch milestones into a presentation.
+
+[Voir les démonstrations en français](https://www.aura-script.com/?utm_source=github&utm_medium=referral&utm_campaign=sales_margin_demo#demonstrations) · [Download the example presentation](https://www.aura-script.com/media/demo-projects/Plan-de-lancement.pptx)
+
 ## Try AuraScript free
 
-Open the [free Web editor](https://app.aura-script.com/) without creating an account, or use the platform links below. AuraScript combines document editing and flexible AI in a local-first workspace; compatible local AI remains free on desktop. If you try it, share your experience on [Product Hunt](https://www.producthunt.com/posts/aurascript) or report a reproducible issue on [GitHub](https://github.com/cheicksylla2006-creator/aurascript/issues).
+Open the [free Web editor](https://app.aura-script.com/) or use the platform links below. AuraScript combines document editing and flexible AI in a local-first workspace; compatible local AI remains free on desktop. If you try it, share your experience on [Product Hunt](https://www.producthunt.com/posts/aurascript) or report a reproducible issue on [GitHub](https://github.com/cheicksylla2006-creator/aurascript/issues).
 
 ## Documentation
 
 [Read the Aura Script guides](https://www.aura-script.com/en/docs) · [Lire la documentation en français](https://www.aura-script.com/documentation)
-
-## Watch Aura Script in action
-
-[Watch the three demos in English](https://www.aura-script.com/en/#demonstrations) · [Voir les démonstrations en français](https://www.aura-script.com/#demonstrations)
-
-The site shows real recordings from the desktop V4 preview. Watch a sales dashboard being coded and previewed, formulas being entered and recalculated in Excel, and a launch presentation being written and turned into a Gantt chart. The Excel and PowerPoint exports are available to download. The short Word export demo uses the Web edition.
 
 ## Download Aura Script
 
@@ -30,7 +30,7 @@ The site shows real recordings from the desktop V4 preview. Watch a sales dashbo
 |---|---|
 | **Windows** (x64 and ARM) | [Microsoft Store](https://apps.microsoft.com/detail/9nsqkw8c6xp8) — automatic updates |
 | **Linux** (x86_64) | [AppImage and .deb — check available release assets](https://github.com/cheicksylla2006-creator/aurascript/releases) |
-| **Web** | [Open AuraScript Web](https://app.aura-script.com/) — free, no account required |
+| **Web** | [Open AuraScript Web](https://app.aura-script.com/) — free Web edition |
 
 On Linux, make the AppImage executable and run it: `chmod +x Aura-Script-x86_64.AppImage && ./Aura-Script-x86_64.AppImage`. This repository contains the Claude plugin and the Linux releases; the application's source code is not published.
 
