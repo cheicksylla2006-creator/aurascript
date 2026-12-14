@@ -34,7 +34,7 @@ Open the [free Web editor](https://app.aura-script.com/) or use the platform lin
 
 On Linux, make the AppImage executable and run it: `chmod +x Aura-Script-x86_64.AppImage && ./Aura-Script-x86_64.AppImage`. This repository contains the Claude plugin and the Linux releases; the application's source code is not published.
 
-**Quick links:** [Open AuraScript Web](https://app.aura-script.com/) · [Official website](https://www.aura-script.com/) · [Windows download](https://apps.microsoft.com/detail/9nsqkw8c6xp8) · [Linux releases](https://github.com/cheicksylla2006-creator/aurascript/releases) · [Report feedback](https://github.com/cheicksylla2006-creator/aurascript/issues) · [Support development](https://www.buymeacoffee.com/cheick).
+**Quick links:** [Open AuraScript Web](https://app.aura-script.com/) · [Official website](https://www.aura-script.com/) · [Windows download](https://apps.microsoft.com/detail/9nsqkw8c6xp8) · [Linux releases](https://github.com/cheicksylla2006-creator/aurascript/releases) · [Contact](#support) · [Report feedback](https://github.com/cheicksylla2006-creator/aurascript/issues) · [Support development](https://www.buymeacoffee.com/cheick).
 
 ## Development update — AuraScript Web 3.2 and desktop 3.2.1 candidates
 
@@ -147,7 +147,7 @@ Support is optional, separate from the Pro subscription, and does not unlock pai
 
 ## Support
 
-- E-mail: cheicksylla615@gmail.com
+- [aurascriptteam@outlook.com](mailto:aurascriptteam@outlook.com)
 - https://www.aura-script.com/
 - https://www.aura-script.com/claude/
 - In the app: Help › About.

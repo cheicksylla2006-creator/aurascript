@@ -48,7 +48,7 @@ Automated adversarial tests cover scenarios including: forged and replayed reque
 
 ## Reporting a vulnerability
 
-E-mail **cheicksylla615@gmail.com** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. We aim to acknowledge reports within 7 days.
+E-mail **[aurascriptteam@outlook.com](mailto:aurascriptteam@outlook.com)** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. We aim to acknowledge reports within 7 days.
 
 ---
 
@@ -59,4 +59,4 @@ Le connecteur n'utilise qu'un canal local, sans port réseau ni serveur.
 - **Vérifications** : les arguments sont vérifiés à trois niveaux.
 - **Vos choix** : vous choisissez ce que l'assistant peut lire et vous approuvez chaque modification.
 
-Pour signaler une faille : **cheicksylla615@gmail.com**, sans publication avant correction.
+Pour signaler une faille, écrivez à **[aurascriptteam@outlook.com](mailto:aurascriptteam@outlook.com)**. Attendez la publication du correctif avant de divulguer les détails.
