@@ -51,7 +51,7 @@ These protections are verified by an automated adversarial test suite, run befor
 
 ## Reporting a vulnerability
 
-E-mail **cheicksylla615@gmail.com** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. You will get an answer within 7 days.
+E-mail **aurascriptteam@outlook.com** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. You will get an answer within 7 days.
 
 ---
 
@@ -63,4 +63,4 @@ Le connecteur n'utilise qu'un canal local, sans port réseau ni serveur.
 - **Vos choix** : vous choisissez ce que l'assistant peut lire et vous approuvez chaque modification.
 - **Depuis la 3.0** : expressions régulières essayées dans un espace isolé et limité dans le temps, écriture de fichiers par l'IA soumise à votre accord, contenus restaurés nettoyés, sauvegardes chiffrées à en-tête authentifié.
 
-Pour signaler une faille : **cheicksylla615@gmail.com**, sans publication avant correction.
+Pour signaler une faille : **aurascriptteam@outlook.com**, sans publication avant correction.

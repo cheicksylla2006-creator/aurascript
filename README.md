@@ -122,7 +122,7 @@ Support is optional, separate from the Pro license, and does not unlock paid fea
 
 ## Support
 
-- E-mail: cheicksylla615@gmail.com
+- E-mail: aurascriptteam@outlook.com
 - https://www.aura-script.com/
 - https://www.aura-script.com/claude/
 - In the app: Help › About.
