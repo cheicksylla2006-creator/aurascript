@@ -65,7 +65,7 @@ This document describes the protections in place. Every statement below is cover
 - Interface tests run on Linux: DPAPI encryption is verified on a Windows PC.
 
 ## 6. Reporting a vulnerability
-cheicksylla615@gmail.com — please do not publish the vulnerability before it is fixed.
+aurascriptteam@outlook.com — please do not publish the vulnerability before it is fixed.
 
 ## Health data (2.6.0)
 - The brain's health tools (treatments and vital signs, glossary, anonymisation) run only inside the app: no network

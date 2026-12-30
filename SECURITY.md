@@ -48,7 +48,7 @@ These protections are verified by an automated adversarial test suite, run befor
 
 ## Reporting a vulnerability
 
-E-mail **cheicksylla615@gmail.com** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. You will get an answer within 7 days.
+E-mail **aurascriptteam@outlook.com** with the details and steps to reproduce. Please do not disclose publicly before a fix is released. You will get an answer within 7 days.
 
 ---
 
@@ -59,4 +59,4 @@ Le connecteur n'utilise qu'un canal local, sans port réseau ni serveur.
 - **Vérifications** : les arguments sont vérifiés à trois niveaux.
 - **Vos choix** : vous choisissez ce que l'assistant peut lire et vous approuvez chaque modification.
 
-Pour signaler une faille : **cheicksylla615@gmail.com**, sans publication avant correction.
+Pour signaler une faille : **aurascriptteam@outlook.com**, sans publication avant correction.

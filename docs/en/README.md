@@ -5,7 +5,7 @@ documents (true A4 pages), presentations, spreadsheets, code, a free-form canvas
 **Aurora**, an AI that runs on the computer itself, or by the author's own online AI (optional API key).
 
 Documents stay on the device and are encrypted by Windows (DPAPI). No account is required. Publisher: SyllaBora.
-Contact: cheicksylla615@gmail.com · Windows: <https://apps.microsoft.com/detail/9nsqkw8c6xp8>
+Contact: aurascriptteam@outlook.com · Windows: <https://apps.microsoft.com/detail/9nsqkw8c6xp8>
 
 ## Documents in this folder
 

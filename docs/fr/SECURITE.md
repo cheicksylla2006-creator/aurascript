@@ -71,7 +71,7 @@ Ce document décrit les protections en place. Chaque affirmation ci-dessous est 
 
 ## 6. Signaler une faille
 
-cheicksylla615@gmail.com — merci de ne pas publier la faille avant sa correction.
+aurascriptteam@outlook.com — merci de ne pas publier la faille avant sa correction.
 
 ## Données de santé (2.6.0)
 - Les outils santé du cerveau local (relevé des traitements et des constantes, glossaire, anonymisation) s'exécutent uniquement dans l'application : aucune requête réseau.

@@ -37,7 +37,7 @@ Full documentation of Aura Script, in English and French. It describes version 2
 | AI, dictation and search models | [docs/en/MODELS.md](docs/en/MODELS.md) | [docs/fr/MODELES.md](docs/fr/MODELES.md) |
 | Local MCP connector | [docs/en/MCP-CONNECTOR.md](docs/en/MCP-CONNECTOR.md) | [docs/fr/CONNECTEUR-MCP.md](docs/fr/CONNECTEUR-MCP.md) |
 
-Website: [aura-script.com](https://www.aura-script.com) · Contact: cheicksylla615@gmail.com
+Website: [aura-script.com](https://www.aura-script.com) · Contact: aurascriptteam@outlook.com
 
 ## Install the Claude plugin
 
@@ -110,7 +110,7 @@ Aura Script and this plugin collect **no personal data**. Your documents are sto
 
 ## Support
 
-- E-mail: cheicksylla615@gmail.com
+- E-mail: aurascriptteam@outlook.com
 - https://aura-script.com/claude/
 - In the app: Help › About.
 
