@@ -135,7 +135,7 @@ These tests validate the connector's JSON-RPC startup and disconnected/read-only
 ## Support
 
 - Website: https://aura-script.com
-- Support: cheicksylla615@gmail.com
+- Support: aurascriptteam@outlook.com
 - Security reports: see [SECURITY.md](SECURITY.md)
 
 ---

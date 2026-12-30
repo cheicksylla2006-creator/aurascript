@@ -83,5 +83,5 @@ We would appreciate feedback on:
 2. Required security, documentation and testing expectations for official directory review.
 3. Whether a developer-relations contact could review the integration design before formal directory submission.
 
-**Project contact:** cheicksylla615@gmail.com  
+**Project contact:** aurascriptteam@outlook.com  
 **Website:** https://aura-script.com

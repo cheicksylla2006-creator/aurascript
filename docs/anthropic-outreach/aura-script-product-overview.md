@@ -50,5 +50,5 @@ Aura Script is an independent project, not a registered company or an existing A
 ## Contact
 
 **Developer:** SyllaBora  
-**Support / project contact:** cheicksylla615@gmail.com  
+**Support / project contact:** aurascriptteam@outlook.com  
 **Website:** https://aura-script.com
